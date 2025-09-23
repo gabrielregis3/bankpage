@@ -8,7 +8,10 @@ The main goal was to practice **responsive layout**, **componentization**, and i
 
 # Preview
 
-soon
+<img width="1535" height="669" alt="image" src="https://github.com/user-attachments/assets/56cc99c0-d9ea-47b8-a081-9f61f2909362" />
+<img width="1537" height="834" alt="image" src="https://github.com/user-attachments/assets/1328ab9f-6afb-41e1-973b-eb82ec35d011" />
+<img width="1526" height="587" alt="image" src="https://github.com/user-attachments/assets/ef29183b-aeef-4e31-b880-750a3790e3fe" />
+<img width="1538" height="858" alt="image" src="https://github.com/user-attachments/assets/47cb334e-1dc5-47e9-b561-90e8602ddfa4" />
 
 ---
 
