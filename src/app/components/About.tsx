@@ -13,45 +13,45 @@ export function About() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap 12 items-center">
 
                     <div className="space-y-6 ml-8">
-                        <p className="text-orange-500 font-bold mb-10" data-aos="fade">SERVIÇOS EXCLUSIVOS</p>
+                        <p className="text-orange-500 font-bold mb-10" data-aos="fade">EXCLUSIVE SERVICES</p>
 
-                        <h1 className="text-6xl font-bold py-7" data-aos="fade">Gerencie suas finanças sem sair de casa</h1>
+                        <h1 className="text-6xl font-bold py-7" data-aos="fade">Manage your money with no hassle, wherever you are</h1>
 
                         <p className="mb-15" data-aos="fade">
-                            Veja como você pode cuidar das suas finanças pelo app Itaú de forma segura, rápida e o melhor, no conforto da sua casa.
+                            Discover how to take care of your finances in a practical, fast, and comfortable way, all from home.
                         </p>
 
                         <ul className="space-y-8">
                             <li className="flex items-center gap-2" data-aos="flip-up" data-aos-delay="100">
                                 <Image
                                     src={iconPhone}
-                                    alt="Icone de telefone"
+                                    alt="Phone icon"
                                 />
-                                Acompanhar sua conta, fazer transferências e pagamentos de onde estiver
+                                Full account control: make transfers, payments, and track your balance in real time
                             </li>
                             <hr className="opacity-20" />
                             <li className="flex items-center gap-2" data-aos="flip-up" data-aos-delay="200">
                                 <Image
                                     src={iconSolutions}
-                                    alt="Icone de soluções"
+                                    alt="Solutions icon"
                                 />
-                                Soluções de empréstimos e renegociação para organizar suas finanças
+                                Financial organization: access loans, renegotiation options, and tools to plan for the future
                             </li>
                             <hr className="opacity-20" />
                             <li className="flex items-center gap-2" data-aos="flip-up" data-aos-delay="300">
                                 <Image
                                     src={iconOptions}
-                                    alt="Icone de opções"
+                                    alt="Options icon"
                                 />
-                                Diversas opções de investimentos, de acordo com o seu perfil de investidor
+                                Investments made easy: choose from different options according to your profile
                             </li>
                             <hr className="opacity-20" />
                             <li className="flex items-center gap-2" data-aos="flip-up" data-aos-delay="400">
                                 <Image
                                     src={iconCard}
-                                    alt="Icone de cartão"
+                                    alt="Card icon"
                                 />
-                                Acompanhe a fatura do seu cartão de crédito e faça compras online com seu cartão virtual
+                                Digital credit card: track your statement and shop online securely
                             </li>
                         </ul>
                     </div>
@@ -60,7 +60,7 @@ export function About() {
                         <div className="relative w-full rounded-3xl overflow-hidden">
                             <Image
                                 src={phoneImage}
-                                alt="Foto do celular"
+                                alt="Photo of a phone displaying the app interface"
                                 quality={100}
                                 className="object-cover mx-auto hidden lg:block"
                                 priority

@@ -14,9 +14,9 @@ export function Features() {
       <div className="container px-4 mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
           <div className="space-y-6 ml-8" data-aos="fade-right">
-            <h1 className="text-4xl font-bold py-7">Conheça Nosso Banco</h1>
+            <h1 className="text-4xl font-bold py-7">Get to Know our Bank</h1>
             <p className="mb-6 text-gray-700">
-              Cartão sem anuidade, conta grátis por tempo indeterminado, gerente à sua disposição e benefícios
+              No annual fee credit card, free account with no time limit, personal manager at your disposal, and exclusive benefits
             </p>
           </div>
 
@@ -24,7 +24,7 @@ export function Features() {
             <div className="relative w-full rounded-3xl overflow-hidden">
               <Image
                 src={uniclassCard}
-                alt="Foto do cartão"
+                alt="Card photo"
                 quality={100}
                 className="object-cover mx-auto"
                 priority
@@ -36,13 +36,13 @@ export function Features() {
           <div className="flex justify-center lg:justify-end">
             <div className="bg-white rounded-2xl shadow-lg p-6 w-full max-w-sm" data-aos="fade-left">
               <h2 className="text-lg text-gray-700 font-semibold mb-4">
-                Sua nova conta em minutos
+                Your new account in just minutes
               </h2>
-              <p className="text-sm text-gray-600 mb-4">Digite seu CPF para começar</p>
+              <p className="text-sm text-gray-600 mb-4">Enter your ID number to get started</p>
 
               <IMaskInput
                 mask="000.000.000-00"
-                placeholder="CPF"
+                placeholder="ID"
                 className="w-full border-b border-gray-300 focus:outline-none focus:border-blue-500 mb-6 p-2"
                 onAccept={(value) => {
                   const onlyNumbers = value.replace(/\D/g, "");
@@ -54,13 +54,13 @@ export function Features() {
                 disabled={!cpf || cpf.length < 11}
                 className="w-full bg-gray-300 disabled:opacity-50 text-white font-semibold py-2 px-4 rounded-md mb-3 enabled:bg-blue-700 enabled:cursor-pointer hover:enabled:bg-blue-800 transition-colors text-center"
               >
-                Abrir conta
+                Open account
               </button>
 
               <button
                 className="cursor-pointer w-full border border-blue-900 text-blue-900 font-semibold py-2 px-4 rounded-md hover:bg-blue-50"
               >
-                Receber salário conosco
+                Receive your salary with us
               </button>
             </div>
           </div>

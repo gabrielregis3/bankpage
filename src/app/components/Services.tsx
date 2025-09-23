@@ -5,25 +5,26 @@ import { ChevronLeft, ChevronRight, BadgeCheck, ListCheck, CreditCard, Headset }
 
 const services = [
     {
-        title: "Conta grátis",
-        description: "Todos os benefícios de uma conta, sem custo por tempo indeterminado. Vamos avisar caso tenha alterações nos termos",
+        title: "Free Account",
+        description: "All the benefits of an account, with no cost for an indefinite period. We’ll notify you if there are any changes to the terms.",
         icon: <BadgeCheck />,
     },
     {
-        title: "Minhas Vantagens",
-        description: "Vantagens desbloqueadas a cada nível: contra grátis, cartão sem anuidade, desconto em apps como deliver ou Uber e muito mais",
+        title: "My Benefits",
+        description: "Unlock perks at every level: free account, no annual fee card, discounts on apps like delivery or Uber, and much more.",
         icon: <ListCheck />,
     },
     {
-        title: "Cartão sem anuidade",
-        description: "Até 2 pontos por dólar gasto, sem anuidade e com a segurança e praticidade do nosso app",
+        title: "No Annual Fee Card",
+        description: "Earn up to 2 points for every dollar spent, with no annual fee and all the security and convenience of our app.",
         icon: <CreditCard />,
     },
     {
-        title: "Atendimento do seu jeito",
-        description: "Gerente exclusivo, atendimento 24h por dia, todos os dias da semana, pelo app ou telefone",
+        title: "Service Your Way",
+        description: "Dedicated account manager, 24/7 support every day of the week, via app or phone.",
         icon: <Headset />,
     },
+
 ]
 
 export function Services() {
@@ -49,7 +50,7 @@ export function Services() {
     return (
         <section className="bg-[#e2e6ff38] py-16">
             <div className="container mx-auto px-4" data-aos="fade-up">
-                <h2 className="text-3xl font-bold ml-6 mb-12">Benefícios de ser do nosso Banco</h2>
+                <h2 className="text-3xl font-bold ml-6 mb-12">Benefits of Banking With Us</h2>
 
                 <div className="relative">
                     <div className="overflow-hidden" ref={emblaRef}>

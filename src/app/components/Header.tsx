@@ -20,7 +20,7 @@ export function Header() {
                 />
                 <Image
                     src={womanImg} //small image
-                    alt="Foto da cliente"
+                    alt="Client's photo"
                     fill
                     sizes="100vw"
                     priority
@@ -32,11 +32,11 @@ export function Header() {
                 <article className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                     <div className="space-y-6">
                         <h1 className="text-4xl md:text-4xl lg:text-6xl font-bold leading-20" data-aos="fade-down" data-aos-delay="300">
-                            Tenha seu banco na palma da mão
+                            Have your bank in the palm of your hand
                         </h1>
 
                         <p className="text-2xl lg:text-2xl" data-aos="fade-down" data-aos-delay="300">
-                            Todas as operações que você precisa em um só lugar. Simples, completo e feito pra você.
+                            All the operations you need in one place. Simple, complete, and made for you.
                         </p>
 
                         <div className="flex gap-x-4 mt-25">
@@ -54,20 +54,20 @@ export function Header() {
                         <div className='ml-40 md:ml-2 lg:ml-2 flex mb-20 mt-30' data-aos="fade" data-aos-delay="600">
                             <Image
                                 src={arrowExplore}
-                                alt="Continue explorando"
+                                alt="Keep exploring"
                                 className="object-contain"
                                 sizes="(max-width: 768px) 0vw, 50vw"
                                 quality={100}
                                 priority
                             />
-                            <p className='ml-4'>Continue explorando</p>
+                            <p className='ml-4'>Keep exploring</p>
                         </div>
                     </div>
 
                     <div className="hidden lg:block h-full relative">
                         <Image
                             src={womanImg} //big image
-                            alt="Foto da cliente"
+                            alt="Client's photo"
                             fill
                             className="object-contain"
                             sizes="(max-width: 768px) 0vw, 50vw"
