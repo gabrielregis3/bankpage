@@ -34,7 +34,7 @@ export function Footer() {
                 <div className="border-b border-white/20 pb-8"></div>
                 <div className='mt-5 text-center space-y-2'>
                     <h3>2025 Banco Pontes Holding S.A. CNPJ: 00.000.000/0001-25</h3>
-                    <p>Praça Roberto Leal, 100, Torre Fernando Nogueiras, Parque Jacaré - ZIP 12345-678 - São Paulo - Brazil</p>
+                    <p>Roberto Leal Square, 100, Fernando Nogueiras Tower, Jacaré Park - Zip Code 12345-678 - São Paulo - Brazil</p>
                 </div>
             </div>
         </section>
